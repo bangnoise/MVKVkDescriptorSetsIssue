@@ -1,0 +1,441 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		558DEF4C2E786D7700BBEA3A /* CoreFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 558DEF4B2E786D7700BBEA3A /* CoreFoundation.framework */; };
+		558DEF4E2E786D8400BBEA3A /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 558DEF4D2E786D8400BBEA3A /* CoreGraphics.framework */; };
+		558DEF502E786D9200BBEA3A /* Metal.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 558DEF4F2E786D9200BBEA3A /* Metal.framework */; };
+		558DEF522E786D9B00BBEA3A /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 558DEF512E786D9B00BBEA3A /* Cocoa.framework */; };
+		558DEF542E786DA600BBEA3A /* IOSurface.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 558DEF532E786DA600BBEA3A /* IOSurface.framework */; };
+		558DEF562E786DBD00BBEA3A /* IOKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 558DEF552E786DBD00BBEA3A /* IOKit.framework */; };
+		558DEF582E786DD500BBEA3A /* QuartzCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 558DEF572E786DD500BBEA3A /* QuartzCore.framework */; };
+		55C2C1212E859CF7009B63E3 /* libMoltenVK.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 55C2C0FA2E859B9A009B63E3 /* libMoltenVK.a */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		55C2C0F92E859B9A009B63E3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 55C2C0EC2E859B9A009B63E3 /* MoltenVK.xcodeproj */;
+			proxyType = 2;
+			remoteGlobalIDString = A9CBEE011B6299D800E45FDC;
+			remoteInfo = "MoltenVK-macOS-static";
+		};
+		55C2C10B2E859BAA009B63E3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 55C2C0EC2E859B9A009B63E3 /* MoltenVK.xcodeproj */;
+			proxyType = 1;
+			remoteGlobalIDString = A9CBED861B6299D800E45FDC;
+			remoteInfo = "MoltenVK-macOS-static";
+		};
+		55C2C1102E859CD2009B63E3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 55C2C10D2E859CD2009B63E3 /* MoltenVKShaderConverter.xcodeproj */;
+			proxyType = 1;
+			remoteGlobalIDString = A93903C01C57E9ED00FE90DC;
+			remoteInfo = "MoltenVKShaderConverter-macOS";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		558DEEF32E7863B600BBEA3A /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 12;
+			dstPath = "";
+			dstSubfolderSpec = 6;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		558DEEF52E7863B600BBEA3A /* VkDescriptorSets */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = VkDescriptorSets; sourceTree = BUILT_PRODUCTS_DIR; };
+		558DEF4B2E786D7700BBEA3A /* CoreFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreFoundation.framework; path = System/Library/Frameworks/CoreFoundation.framework; sourceTree = SDKROOT; };
+		558DEF4D2E786D8400BBEA3A /* CoreGraphics.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreGraphics.framework; path = System/Library/Frameworks/CoreGraphics.framework; sourceTree = SDKROOT; };
+		558DEF4F2E786D9200BBEA3A /* Metal.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Metal.framework; path = System/Library/Frameworks/Metal.framework; sourceTree = SDKROOT; };
+		558DEF512E786D9B00BBEA3A /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = System/Library/Frameworks/Cocoa.framework; sourceTree = SDKROOT; };
+		558DEF532E786DA600BBEA3A /* IOSurface.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = IOSurface.framework; path = System/Library/Frameworks/IOSurface.framework; sourceTree = SDKROOT; };
+		558DEF552E786DBD00BBEA3A /* IOKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = IOKit.framework; path = System/Library/Frameworks/IOKit.framework; sourceTree = SDKROOT; };
+		558DEF572E786DD500BBEA3A /* QuartzCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = QuartzCore.framework; path = System/Library/Frameworks/QuartzCore.framework; sourceTree = SDKROOT; };
+		55C2C0EC2E859B9A009B63E3 /* MoltenVK.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; name = MoltenVK.xcodeproj; path = MoltenVK/MoltenVK/MoltenVK.xcodeproj; sourceTree = "<group>"; };
+		55C2C10D2E859CD2009B63E3 /* MoltenVKShaderConverter.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; name = MoltenVKShaderConverter.xcodeproj; path = "/Users/tom-derivative/TDDev/VkDescriptorSets/MoltenVK/MoltenVKShaderConverter/MoltenVKShaderConverter.xcodeproj"; sourceTree = "<absolute>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
+		55AC86CF2E79AEAB00CE2E84 /* Exceptions for "VkDescriptorSets" folder in "Copy Files" phase from "VkDescriptorSets" target */ = {
+			isa = PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet;
+			buildPhase = 558DEEF32E7863B600BBEA3A /* CopyFiles */;
+			membershipExceptions = (
+				a.spv,
+				b.spv,
+			);
+		};
+/* End PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		558DEEF72E7863B600BBEA3A /* VkDescriptorSets */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				55AC86CF2E79AEAB00CE2E84 /* Exceptions for "VkDescriptorSets" folder in "Copy Files" phase from "VkDescriptorSets" target */,
+			);
+			path = VkDescriptorSets;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		558DEEF22E7863B600BBEA3A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				55C2C1212E859CF7009B63E3 /* libMoltenVK.a in Frameworks */,
+				558DEF582E786DD500BBEA3A /* QuartzCore.framework in Frameworks */,
+				558DEF542E786DA600BBEA3A /* IOSurface.framework in Frameworks */,
+				558DEF4E2E786D8400BBEA3A /* CoreGraphics.framework in Frameworks */,
+				558DEF522E786D9B00BBEA3A /* Cocoa.framework in Frameworks */,
+				558DEF4C2E786D7700BBEA3A /* CoreFoundation.framework in Frameworks */,
+				558DEF502E786D9200BBEA3A /* Metal.framework in Frameworks */,
+				558DEF562E786DBD00BBEA3A /* IOKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		558DEEEC2E7863B600BBEA3A = {
+			isa = PBXGroup;
+			children = (
+				55C2C0EC2E859B9A009B63E3 /* MoltenVK.xcodeproj */,
+				558DEEF72E7863B600BBEA3A /* VkDescriptorSets */,
+				558DEF2A2E78679E00BBEA3A /* Frameworks */,
+				558DEEF62E7863B600BBEA3A /* Products */,
+				55C2C10D2E859CD2009B63E3 /* MoltenVKShaderConverter.xcodeproj */,
+			);
+			sourceTree = "<group>";
+		};
+		558DEEF62E7863B600BBEA3A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				558DEEF52E7863B600BBEA3A /* VkDescriptorSets */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		558DEF2A2E78679E00BBEA3A /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				558DEF572E786DD500BBEA3A /* QuartzCore.framework */,
+				558DEF552E786DBD00BBEA3A /* IOKit.framework */,
+				558DEF532E786DA600BBEA3A /* IOSurface.framework */,
+				558DEF512E786D9B00BBEA3A /* Cocoa.framework */,
+				558DEF4F2E786D9200BBEA3A /* Metal.framework */,
+				558DEF4D2E786D8400BBEA3A /* CoreGraphics.framework */,
+				558DEF4B2E786D7700BBEA3A /* CoreFoundation.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		55C2C0ED2E859B9A009B63E3 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				55C2C0FA2E859B9A009B63E3 /* libMoltenVK.a */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		55C2C10E2E859CD2009B63E3 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		558DEEF42E7863B600BBEA3A /* VkDescriptorSets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 558DEEFC2E7863B600BBEA3A /* Build configuration list for PBXNativeTarget "VkDescriptorSets" */;
+			buildPhases = (
+				558DEEF12E7863B600BBEA3A /* Sources */,
+				558DEEF22E7863B600BBEA3A /* Frameworks */,
+				558DEEF32E7863B600BBEA3A /* CopyFiles */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				55C2C1112E859CD2009B63E3 /* PBXTargetDependency */,
+				55C2C10C2E859BAA009B63E3 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				558DEEF72E7863B600BBEA3A /* VkDescriptorSets */,
+			);
+			name = VkDescriptorSets;
+			packageProductDependencies = (
+			);
+			productName = VkDescriptorSets;
+			productReference = 558DEEF52E7863B600BBEA3A /* VkDescriptorSets */;
+			productType = "com.apple.product-type.tool";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		558DEEED2E7863B600BBEA3A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					558DEEF42E7863B600BBEA3A = {
+						CreatedOnToolsVersion = 16.4;
+					};
+				};
+			};
+			buildConfigurationList = 558DEEF02E7863B600BBEA3A /* Build configuration list for PBXProject "VkDescriptorSets" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 558DEEEC2E7863B600BBEA3A;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 558DEEF62E7863B600BBEA3A /* Products */;
+			projectDirPath = "";
+			projectReferences = (
+				{
+					ProductGroup = 55C2C0ED2E859B9A009B63E3 /* Products */;
+					ProjectRef = 55C2C0EC2E859B9A009B63E3 /* MoltenVK.xcodeproj */;
+				},
+				{
+					ProductGroup = 55C2C10E2E859CD2009B63E3 /* Products */;
+					ProjectRef = 55C2C10D2E859CD2009B63E3 /* MoltenVKShaderConverter.xcodeproj */;
+				},
+			);
+			projectRoot = "";
+			targets = (
+				558DEEF42E7863B600BBEA3A /* VkDescriptorSets */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXReferenceProxy section */
+		55C2C0FA2E859B9A009B63E3 /* libMoltenVK.a */ = {
+			isa = PBXReferenceProxy;
+			fileType = archive.ar;
+			path = libMoltenVK.a;
+			remoteRef = 55C2C0F92E859B9A009B63E3 /* PBXContainerItemProxy */;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+/* End PBXReferenceProxy section */
+
+/* Begin PBXSourcesBuildPhase section */
+		558DEEF12E7863B600BBEA3A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		55C2C10C2E859BAA009B63E3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "MoltenVK-macOS-static";
+			targetProxy = 55C2C10B2E859BAA009B63E3 /* PBXContainerItemProxy */;
+		};
+		55C2C1112E859CD2009B63E3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "MoltenVKShaderConverter-macOS";
+			targetProxy = 55C2C1102E859CD2009B63E3 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		558DEEFA2E7863B600BBEA3A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = SWFQ99ZP9J;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.5;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+			};
+			name = Debug;
+		};
+		558DEEFB2E7863B600BBEA3A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = SWFQ99ZP9J;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.5;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+			};
+			name = Release;
+		};
+		558DEEFD2E7863B600BBEA3A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = SWFQ99ZP9J;
+				ENABLE_HARDENED_RUNTIME = YES;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path";
+				MACOSX_DEPLOYMENT_TARGET = 11.5;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SYSTEM_HEADER_SEARCH_PATHS = (
+					"\"$(SRCROOT)/../../Projects/MoltenVK/MoltenVK/MoltenVK/API\"",
+					"\"$(SRCROOT)/../../Projects/MoltenVK/MoltenVK/include\"",
+				);
+			};
+			name = Debug;
+		};
+		558DEEFE2E7863B600BBEA3A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = SWFQ99ZP9J;
+				ENABLE_HARDENED_RUNTIME = YES;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path";
+				MACOSX_DEPLOYMENT_TARGET = 11.5;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SYSTEM_HEADER_SEARCH_PATHS = (
+					"\"$(SRCROOT)/../../Projects/MoltenVK/MoltenVK/MoltenVK/API\"",
+					"\"$(SRCROOT)/../../Projects/MoltenVK/MoltenVK/include\"",
+				);
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		558DEEF02E7863B600BBEA3A /* Build configuration list for PBXProject "VkDescriptorSets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				558DEEFA2E7863B600BBEA3A /* Debug */,
+				558DEEFB2E7863B600BBEA3A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		558DEEFC2E7863B600BBEA3A /* Build configuration list for PBXNativeTarget "VkDescriptorSets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				558DEEFD2E7863B600BBEA3A /* Debug */,
+				558DEEFE2E7863B600BBEA3A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 558DEEED2E7863B600BBEA3A /* Project object */;
+}
